@@ -2,8 +2,11 @@
 <html lang="pt-br">
 
 <head>
+    {{-- Metadados básicos para codificação correta e layout responsivo. --}}
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+
+    {{-- Valores padrão que podem ser sobrescritos por cada página com @section. --}}
     <meta name="description" content="@yield('description', 'Projeto Laravel com template Start Bootstrap')" />
     <meta name="author" content="@yield('author', 'Projeto Deploy')" />
     <title>@yield('title', 'Projeto novo') - @yield('subtitle', 'Revisão')</title>
@@ -18,7 +21,7 @@
     @show
 </head>
 
-{{-- Cada view decide o conteúdo principal dentro desta seção. --}}
+{{-- Cada view decide o conteúdo principal dentro desta seção body. --}}
 @section('body')
 @show
 
