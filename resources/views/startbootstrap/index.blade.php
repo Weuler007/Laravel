@@ -1,33 +1,23 @@
-<!DOCTYPE html>
-<html lang="en">
+@extends('startbootstrap.layout')
 
-<head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
-    <meta name="description" content="" />
-    <meta name="author" content="" />
-    <title>Heroic Features - Start Bootstrap Template</title>
-    <!-- Favicon-->
-    <link rel="icon" type="image/x-icon" href="assets/favicon.ico" />
-    <!-- Bootstrap icons-->
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.4.1/font/bootstrap-icons.css" rel="stylesheet" />
-    <!-- Core theme CSS (includes Bootstrap)-->
-    <link href="css/styles.css" rel="stylesheet" />
-</head>
+@section('title', 'Início')
+@section('subtitle', 'Página inicial')
 
+@section('body')
 <body>
-    <!-- Responsive navbar-->
-    @include('startbootstrap.components.navbar')
-    <!-- Header-->
-    @include('startbootstrap.components.header')
-    <!-- Page Content-->
-    @include('startbootstrap.page-content')
-    <!-- Footer-->
-    @include('startbootstrap.components.footer')
-    <!-- Bootstrap core JS-->
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"></script>
-    <!-- Core theme JS-->
-    <script src="js/scripts.js"></script>
-</body>
+  {{-- Navbar reutilizável com os links principais do site. --}}
+  @include('startbootstrap.components.navbar')
 
-</html>
+  {{-- Destaque principal da página inicial. --}}
+  @include('startbootstrap.components.header')
+
+  {{-- Cards de conteúdo vindos do template Start Bootstrap. --}}
+  @include('startbootstrap.page-content')
+
+  {{-- Rodapé comum do projeto. --}}
+  @include('startbootstrap.components.footer')
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="{{ asset('js/scripts.js') }}"></script>
+</body>
+@endsection
